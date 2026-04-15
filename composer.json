@@ -1,0 +1,6 @@
+{
+    "name": "student/php-stationery-store",
+    "description": "Week 1 Lab - PHP Mini Stationery Store App",
+    "type": "project",
+    "require": {}
+}
